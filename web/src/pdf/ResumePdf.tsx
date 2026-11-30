@@ -1,4 +1,5 @@
 import { Document, Link, Page, StyleSheet, Text, View } from "@react-pdf/renderer";
+import "./fonts";
 import { SECTION_TITLES, type CvState, type SectionKey } from "../types";
 
 const filled = (items: string[]) => items.map((item) => item.trim()).filter(Boolean);
