@@ -39,7 +39,7 @@ export type SectionKey = "work" | "education" | "projects" | "skills" | "referee
 
 export interface Settings {
   accent: string;
-  font: "Helvetica" | "Times-Roman" | "Courier";
+  font: "Inter" | "Merriweather" | "Helvetica" | "Times-Roman" | "Courier";
   fontSize: number;
   pageSize: "A4" | "LETTER";
   order: SectionKey[];
@@ -107,7 +107,7 @@ export const initialState = (): CvState => ({
   },
   settings: {
     accent: "#ff6600",
-    font: "Helvetica",
+    font: "Inter",
     fontSize: 10,
     pageSize: "A4",
     order: ["work", "education", "projects", "skills", "referees"],

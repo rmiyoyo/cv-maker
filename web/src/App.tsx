@@ -204,8 +204,10 @@ export function App() {
               <label className="field">
                 <span>Font</span>
                 <select value={settings.font} onChange={(e) => setSettings({ font: e.target.value as Settings["font"] })}>
-                  <option value="Helvetica">Sans serif</option>
-                  <option value="Times-Roman">Serif</option>
+                  <option value="Inter">Inter</option>
+                  <option value="Merriweather">Merriweather</option>
+                  <option value="Helvetica">Helvetica</option>
+                  <option value="Times-Roman">Times</option>
                   <option value="Courier">Monospace</option>
                 </select>
               </label>
