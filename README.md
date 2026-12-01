@@ -91,3 +91,7 @@ cd ../server && GOOS=linux GOARCH=amd64 go build -o cv-maker .
 ```sh
 STATIC_DIR=/srv/cv-maker/dist PORT=8080 /srv/cv-maker/cv-maker
 ```
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
